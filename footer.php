@@ -1,6 +1,6 @@
 <hr>
 <footer>
-    <p>&copy; 2025 sahnisha231@</p>
+    <p>https://github.com/Nisha-sah/FullStack-Workshop5</p>
 </footer>
 </body>
 </html>
