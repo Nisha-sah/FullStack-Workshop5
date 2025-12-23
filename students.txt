@@ -1,0 +1,4 @@
+
+Name = Nisha, Email = sahnisha231@gmail.com, Skills = ["HTML","CSS","JS"]
+Name = Pragya, Email = pragya@gmail.com, Skills = ["JavaScript","React","PHP"]
+Name = Nisha Sah, Email = sahnisha231@gmail.com, Skills = ["HTML"]
